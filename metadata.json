@@ -1,0 +1,10 @@
+{
+  "name": "VisionX AI",
+  "description": "AI-powered Eye Power Detection and Optical Shop Management System with Gemini retinal analysis, Snellen vision testing, virtual frame try-on, prescriptions, appointments, and analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
